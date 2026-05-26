@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 1 Lesson 1: Concept & Review Guide</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+        /* Times New Roman Traditional Academic Style */
+        body {
+            font-family: 'Times New Roman', Times, 'Sarabun', serif;
+            background-color: #faf9f6; /* Premium ivory paper texture */
+            color: #1c2430; /* Academic deep blue-gray */
+        }
+
+        h1, h2, h3, h4, .academic-header {
+            font-family: 'Playfair Display', 'Times New Roman', Times, 'Sarabun', serif;
+        }
+
+        /* Color definitions */
+        .color-navy { color: #0f294a; }
+        .bg-navy { background-color: #0f294a; }
+        .border-navy { border-color: #0f294a; }
+        .color-crimson { color: #8a151b; }
+        .bg-crimson { background-color: #8a151b; }
+        .color-gold { color: #b8902d; }
+        .bg-gold { background-color: #b8902d; }
+        .border-gold { border-color: #b8902d; }
+
+        /* Fancy print parameters */
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white !important; color: black !important; }
+            .print-container {
+                box-shadow: none !important;
+                border: 1px solid #ccc !important;
+                background: white !important;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between">
+
+    <!-- MASTER HEADER BANNER -->
+    <header class="bg-navy border-b-4 border-gold shadow-md py-6 px-4 no-print text-white">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-4">
+                <!-- Scholastic Graphic Emblem -->
+                <div class="p-3 bg-white/10 rounded-full border border-gold/40">
+                    <svg class="w-10 h-10 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-xs text-gold font-bold tracking-widest block uppercase">Bilingual Matthayom 3 EP STEM</span>
+                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight">Module 1 Lesson 1 (Mo1-L1): Interactive Companion</h1>
+                    <p class="text-xs text-gray-300 italic">คู่มือเฉลยและพัฒนาทักษะแบบโต้ตอบ: ตรวจสอบความเข้าใจและแบบทดสอบประจำบทเรียน</p>
+                </div>
+            </div>
+            
+            <!-- Tab Controls -->
+            <div class="flex flex-wrap gap-2">
+                <button onclick="switchTab('study')" id="btn-study" class="px-4 py-2 bg-gold text-slate-900 font-semibold rounded shadow transition hover:bg-yellow-500 text-xs md:text-sm">
+                    📖 Core Explanations
+                </button>
+                <button onclick="switchTab('practice')" id="btn-practice" class="px-4 py-2 bg-slate-800 text-gray-300 font-semibold rounded shadow transition hover:bg-slate-700 text-xs md:text-sm">
+                    🧩 Interactive Test Board
+                </button>
+                <button onclick="window.print()" class="px-4 py-2 bg-crimson text-white font-semibold rounded shadow transition hover:bg-red-800 text-xs md:text-sm">
+                    🖨️ Print PDF Handout
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENT ELEMENT -->
+    <main class="max-w-5xl mx-auto w-full px-4 py-8 flex-grow">
+
+        <!-- CORE WELCOME / SYLLABUS PANEL -->
+        <div class="bg-white border-l-4 border-gold p-4 mb-8 rounded shadow-sm flex flex-col md:flex-row justify-between items-start md:items-center no-print">
+            <div>
+                <h2 class="text-lg font-bold color-navy">Design Process & Core Vocabulary System / ความรู้ความเข้าใจวิศวกรรมพื้นฐาน</h2>
+                <p class="text-sm text-gray-600 mt-0.5">Explore answers, phonetics, and contextual definitions designed specially for Thai Grade 9 Bilingual/EP students.</p>
+            </div>
+            <span class="mt-2 md:mt-0 px-3 py-1 bg-blue-100 text-blue-900 text-xs font-bold rounded">M.3 Curriculum Verified</span>
+        </div>
+
+
+        <!-- ==================== TAB 1: STUDY & ANSWERS ==================== -->
+        <section id="tab-study" class="space-y-12">
+
+            <!-- CONCEPT CHECK PARAGRAPH KEY -->
+            <div class="bg-white rounded-lg shadow-md border border-gray-200 p-6 md:p-8 print-container">
+                <div class="border-b border-gold/40 pb-4 mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                    <div>
+                        <span class="text-xs font-bold text-red-700 uppercase tracking-widest block">SECTION I: PARAGRAPH COMPLETION</span>
+                        <h2 class="text-2xl font-bold color-navy">Mo1-L1: Key Concept Check Answers</h2>
+                        <p class="text-xs text-gray-500">Correct answers filled into the paragraph for complete contextual understanding.</p>
+                    </div>
+                    <span class="bg-navy text-white text-xs px-3 py-1 rounded font-bold">เฉลยการเติมคำในช่องว่าง</span>
+                </div>
+
+                <!-- Word Bank Visual Indicators -->
+                <div class="mb-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gray-500 block mb-2">Word Bank (คลังคำศัพท์):</span>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-md bg-red-100 text-red-900 border border-red-300 font-bold text-sm">problem (ปัญหา)</span>
+                        <span class="px-3 py-1.5 rounded-md bg-amber-100 text-amber-900 border border-amber-300 font-bold text-sm">brainstorm (ระดมสมอง)</span>
+                        <span class="px-3 py-1.5 rounded-md bg-emerald-100 text-emerald-900 border border-emerald-300 font-bold text-sm">select (เลือกแนวทาง)</span>
+                        <span class="px-3 py-1.5 rounded-md bg-blue-100 text-blue-900 border border-blue-300 font-bold text-sm">prototype (แบบจำลองต้นแบบ)</span>
+                        <span class="px-3 py-1.5 rounded-md bg-indigo-100 text-indigo-900 border border-indigo-300 font-bold text-sm">test (ทดสอบ)</span>
+                        <span class="px-3 py-1.5 rounded-md bg-purple-100 text-purple-900 border border-purple-300 font-bold text-sm">improve (ปรับปรุง)</span>
+                        <span class="px-3 py-1.5 rounded-md bg-teal-100 text-teal-900 border border-teal-300 font-bold text-sm">present (นำเสนอ)</span>
+                    </div>
+                </div>
+
+                <!-- Text Paragraph Display -->
+                <div class="p-6 md:p-8 bg-amber-50/40 rounded-lg border border-yellow-200 leading-relaxed text-lg md:text-xl relative shadow-inner">
+                    <span class="absolute top-2 right-2 text-[10px] text-gray-400 select-none">BILINGUAL FULL STORY</span>
+                    <p class="indent-8 text-justify">
+                        The Engineering Design Process begins when you identify a 
+                        <span class="inline-block px-2 py-0.5 rounded bg-red-100 text-red-900 border border-red-300 font-bold whitespace-nowrap">problem</span> 
+                        <span class="text-xs text-red-800 font-bold block sm:inline italic">(ปัญหา)</span>. 
+                        After researching, the next step is to 
+                        <span class="inline-block px-2 py-0.5 rounded bg-amber-100 text-amber-900 border border-amber-300 font-bold whitespace-nowrap">brainstorm</span> 
+                        <span class="text-xs text-amber-800 font-bold block sm:inline italic">(ระดมความคิด)</span> 
+                        as many solutions as possible. From this list of ideas, you must 
+                        <span class="inline-block px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 border border-emerald-300 font-bold whitespace-nowrap">select</span> 
+                        <span class="text-xs text-emerald-800 font-bold block sm:inline italic">(คัดเลือกแนวทางที่ดีที่สุด)</span> 
+                        the best one to develop further. You then plan and build a 
+                        <span class="inline-block px-2 py-0.5 rounded bg-blue-100 text-blue-900 border border-blue-300 font-bold whitespace-nowrap">prototype</span> 
+                        <span class="text-xs text-blue-800 font-bold block sm:inline italic">(ชิ้นงานจำลองต้นแบบ)</span>, 
+                        which is an early model of your solution. It is very important to 
+                        <span class="inline-block px-2 py-0.5 rounded bg-indigo-100 text-indigo-900 border border-indigo-300 font-bold whitespace-nowrap">test</span> 
+                        <span class="text-xs text-indigo-800 font-bold block sm:inline italic">(ทดลองใช้)</span> 
+                        this model to see if it works and to find its weaknesses. Based on the results, you then 
+                        <span class="inline-block px-2 py-0.5 rounded bg-purple-100 text-purple-900 border border-purple-300 font-bold whitespace-nowrap">improve</span> 
+                        <span class="text-xs text-purple-800 font-bold block sm:inline italic">(แก้ไขปรับปรุงชิ้นงาน)</span> 
+                        the design. The final step is to 
+                        <span class="inline-block px-2 py-0.5 rounded bg-teal-100 text-teal-900 border border-teal-300 font-bold whitespace-nowrap">present</span> 
+                        <span class="text-xs text-teal-800 font-bold block sm:inline italic">(นำเสนอสรุปข้อมูลชิ้นงาน)</span> 
+                        your solution to others.
+                    </p>
+                </div>
+
+                <!-- Phonetic Pronunciation Guide & Explanations -->
+                <div class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="p-4 bg-slate-50 rounded border border-gray-100">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold text-red-700">VOCAB CARD 1</span>
+                            <span class="text-xs font-mono text-gray-400">/ˈprɒb.ləm/</span>
+                        </div>
+                        <h4 class="font-bold text-lg color-navy">Problem</h4>
+                        <p class="text-xs text-gray-500 italic">Pronunciation: "พรอพ-เบลม"</p>
+                        <p class="text-sm text-gray-700 mt-2">What triggers the process? Highlighting an unfulfilled human need or a limitation of current tech.</p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded border border-gray-100">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold text-amber-700">VOCAB CARD 2</span>
+                            <span class="text-xs font-mono text-gray-400">/ˈbreɪn.stɔːm/</span>
+                        </div>
+                        <h4 class="font-bold text-lg color-navy">Brainstorm</h4>
+                        <p class="text-xs text-gray-500 italic">Pronunciation: "เบรน-สตรอม"</p>
+                        <p class="text-sm text-gray-700 mt-2">The focus here is <strong>Quantity</strong>. The goal is to generate wild, massive arrays of diverse creative solutions.</p>
+                    </div>
+
+                    <div class="p-4 bg-slate-50 rounded border border-gray-100">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold text-blue-700">VOCAB CARD 3</span>
+                            <span class="text-xs font-mono text-gray-400">/ˈproʊ.tə.taɪp/</span>
+                        </div>
+                        <h4 class="font-bold text-lg color-navy">Prototype</h4>
+                        <p class="text-xs text-gray-500 italic">Pronunciation: "โพร-โท-ไทป์"</p>
+                        <p class="text-sm text-gray-700 mt-2">A low-cost, simplified actual build. Crucial for discovering hidden material issues and sizing design traps.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LESSON REVIEW QUIZ MULTIPLE CHOICE KEY -->
+            <div class="bg-white rounded-lg shadow-md border border-gray-200 p-6 md:p-8 print-container">
+                <div class="border-b border-gold/40 pb-4 mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                    <div>
+                        <span class="text-xs font-bold text-red-700 uppercase tracking-widest block">SECTION II: MULTIPLE CHOICE</span>
+                        <h2 class="text-2xl font-bold color-navy">Mo1-L1: Lesson Review Quiz Explanations</h2>
+                        <p class="text-xs text-gray-500">Explanations on correct choices versus clever traps.</p>
+                    </div>
+                    <span class="bg-navy text-white text-xs px-3 py-1 rounded font-bold">เฉลยละเอียดและวิเคราะห์ตัวเลือก</span>
+                </div>
+
+                <!-- QUIZ QUESTION LIST -->
+                <div class="space-y-8">
+                    <!-- QUESTION 1 -->
+                    <div class="p-5 rounded-lg border-l-4 border-emerald-500 bg-emerald-50/30">
+                        <div class="flex justify-between items-start gap-2">
+                            <span class="text-xs font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded">QUESTION 1</span>
+                            <span class="text-xs font-semibold text-gray-500">Key: Option B</span>
+                        </div>
+                        <h3 class="font-bold text-lg color-navy mt-2">1. What is the primary purpose of the Engineering Design Process?</h3>
+                        <p class="text-xs text-gray-600 italic">จุดประสงค์หลักของกระบวนการออกแบบทางวิศวกรรมคืออะไร?</p>
+                        
+                        <!-- Options visualization -->
+                        <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">A. To conduct scientific experiments.</div>
+                            <div class="p-2 rounded bg-emerald-100 border border-emerald-300 font-bold text-emerald-900">B. To find practical solutions to real-world problems.</div>
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">C. To write a research paper.</div>
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">D. To learn about historical inventions.</div>
+                        </div>
+
+                        <!-- Bilingual explanation -->
+                        <div class="mt-3 p-3 bg-white rounded border border-emerald-100 text-xs text-gray-700 space-y-1">
+                            <p class="font-bold text-emerald-800">💡 Academic Explanation:</p>
+                            <p><strong>English:</strong> While science aims to conduct experiments to find truths about nature (Option A), <em>Engineering</em> is explicitly focused on designing practical solutions to solve specific human needs (Option B).</p>
+                            <p class="italic text-gray-600"><strong>ภาษาไทย:</strong> วิทยาศาสตร์มุ่งเน้นทดลองหาความจริงตามธรรมชาติ (ข้อ A) แต่ "วิศวกรรม" มีหน้าที่ชัดเจนคือการสร้างชิ้นงานหรือวิธีการเพื่อแก้ไขปัญหาจริงในชีวิตประจำวัน (ข้อ B)</p>
+                        </div>
+                    </div>
+
+                    <!-- QUESTION 2 -->
+                    <div class="p-5 rounded-lg border-l-4 border-emerald-500 bg-emerald-50/30">
+                        <div class="flex justify-between items-start gap-2">
+                            <span class="text-xs font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded">QUESTION 2</span>
+                            <span class="text-xs font-semibold text-gray-500">Key: Option C</span>
+                        </div>
+                        <h3 class="font-bold text-lg color-navy mt-2">2. What is a "prototype"?</h3>
+                        <p class="text-xs text-gray-600 italic">"Prototype" (ชิ้นงานจำลองต้นแบบ) คืออะไร?</p>
+                        
+                        <!-- Options visualization -->
+                        <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">A. The final, perfect version of a product.</div>
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">B. A list of ideas for a solution.</div>
+                            <div class="p-2 rounded bg-emerald-100 border border-emerald-300 font-bold text-emerald-900">C. An early model built to test a concept.</div>
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">D. The marketing plan for a new invention.</div>
+                        </div>
+
+                        <!-- Bilingual explanation -->
+                        <div class="mt-3 p-3 bg-white rounded border border-emerald-100 text-xs text-gray-700 space-y-1">
+                            <p class="font-bold text-emerald-800">💡 Academic Explanation:</p>
+                            <p><strong>English:</strong> A prototype is not the final commercial launch product (Option A). It is a rapid, raw, cost-effective initial model designed for testing and diagnosing weaknesses early on (Option C).</p>
+                            <p class="italic text-gray-600"><strong>ภาษาไทย:</strong> ชิ้นงานต้นแบบยังไม่ใช่สินค้าสำเร็จรูปสมบูรณ์แบบ (ข้อ A) แต่มันคือโมเดลจำลองตัวแรกที่สร้างขึ้นเพื่อทดสอบความเป็นไปได้ทางวิศวกรรมและค้นหาจุดอ่อนเบื้องต้น (ข้อ C)</p>
+                        </div>
+                    </div>
+
+                    <!-- QUESTION 3 -->
+                    <div class="p-5 rounded-lg border-l-4 border-emerald-500 bg-emerald-50/30">
+                        <div class="flex justify-between items-start gap-2">
+                            <span class="text-xs font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded">QUESTION 3</span>
+                            <span class="text-xs font-semibold text-gray-500">Key: Option D</span>
+                        </div>
+                        <h3 class="font-bold text-lg color-navy mt-2">3. Limitations on a design, such as budget or available materials, are called</h3>
+                        <p class="text-xs text-gray-600 italic">ข้อจำกัดของการออกแบบ เช่น งบประมาณการสร้าง หรือประเภทวัสดุที่หาได้ เรียกว่าอะไร?</p>
+                        
+                        <!-- Options visualization -->
+                        <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">A. Prototypes</div>
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">B. Solutions</div>
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">C. Problems</div>
+                            <div class="p-2 rounded bg-emerald-100 border border-emerald-300 font-bold text-emerald-900">D. Constraints</div>
+                        </div>
+
+                        <!-- Bilingual explanation -->
+                        <div class="mt-3 p-3 bg-white rounded border border-emerald-100 text-xs text-gray-700 space-y-1">
+                            <p class="font-bold text-emerald-800">💡 Academic Explanation:</p>
+                            <p><strong>English:</strong> <em>Constraints</em> (Option D) represent the boundaries engineers must design within. Common examples include limited budgets, safety regulations, and manufacturing deadlines.</p>
+                            <p class="italic text-gray-600"><strong>ภาษาไทย:</strong> ข้อจำกัดหรือกฎเกณฑ์ตีกรอบการทำงาน (Constraints) เช่น จำนวนเงินจำกัด หรือเวลาที่ส่งผลกระทบต่อสิ่งประดิษฐ์ (ข้อ D)</p>
+                        </div>
+                    </div>
+
+                    <!-- QUESTION 4 -->
+                    <div class="p-5 rounded-lg border-l-4 border-emerald-500 bg-emerald-50/30">
+                        <div class="flex justify-between items-start gap-2">
+                            <span class="text-xs font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded">QUESTION 4</span>
+                            <span class="text-xs font-semibold text-gray-500">Key: Option C</span>
+                        </div>
+                        <h3 class="font-bold text-lg color-navy mt-2">4. Which step involves thinking of as many creative ideas as possible?</h3>
+                        <p class="text-xs text-gray-600 italic">ขั้นตอนใดที่เกี่ยวข้องกับการร่วมระดมความคิดสร้างสรรค์ให้ได้หลากหลายตัวเลือกมากที่สุด?</p>
+                        
+                        <!-- Options visualization -->
+                        <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">A. Testing the Prototype</div>
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">B. Problem Identification</div>
+                            <div class="p-2 rounded bg-emerald-100 border border-emerald-300 font-bold text-emerald-900">C. Gathering Information and Brainstorming</div>
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">D. Presenting the Solution</div>
+                        </div>
+
+                        <!-- Bilingual explanation -->
+                        <div class="mt-3 p-3 bg-white rounded border border-emerald-100 text-xs text-gray-700 space-y-1">
+                            <p class="font-bold text-emerald-800">💡 Academic Explanation:</p>
+                            <p><strong>English:</strong> Gathering information and Brainstorming (Option C) emphasizes unrestrained idea generation. Criticisms are withheld to let creative solutions emerge freely before selections are narrowed.</p>
+                            <p class="italic text-gray-600"><strong>ภาษาไทย:</strong> การระดมสมอง (Brainstorming) ส่งเสริมการเสนอไอเดียอิสระแปลกใหม่โดยไม่มีข้อห้าม เพื่อคัดเลือกและค้นพบแนวคิดแปลกใหม่ที่ดีที่สุด (ข้อ C)</p>
+                        </div>
+                    </div>
+
+                    <!-- QUESTION 5 -->
+                    <div class="p-5 rounded-lg border-l-4 border-emerald-500 bg-emerald-50/30">
+                        <div class="flex justify-between items-start gap-2">
+                            <span class="text-xs font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded">QUESTION 5</span>
+                            <span class="text-xs font-semibold text-gray-500">Key: Option B</span>
+                        </div>
+                        <h3 class="font-bold text-lg color-navy mt-2">5. Why is the Engineering Design Process often shown as a cycle?</h3>
+                        <p class="text-xs text-gray-600 italic">ทำไมกระบวนการออกแบบวิศวกรรมจึงมักถูกแสดงสัญลักษณ์ออกมาเป็นกระบวนการวนรอบ (Cycle)?</p>
+                        
+                        <!-- Options visualization -->
+                        <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">A. Because it has no beginning or end.</div>
+                            <div class="p-2 rounded bg-emerald-100 border border-emerald-300 font-bold text-emerald-900">B. Because it is a process of continuous testing and improvement.</div>
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">C. Because it is only used for designing wheels.</div>
+                            <div class="p-2 rounded bg-white border text-gray-400 line-through">D. Because each step is equally difficult.</div>
+                        </div>
+
+                        <!-- Bilingual explanation -->
+                        <div class="mt-3 p-3 bg-white rounded border border-emerald-100 text-xs text-gray-700 space-y-1">
+                            <p class="font-bold text-emerald-800">💡 Academic Explanation:</p>
+                            <p><strong>English:</strong> The design process repeats because failure in testing serves as data for adjustments. Engineers iterate to consistently refine and elevate structural or system efficacy (Option B).</p>
+                            <p class="italic text-gray-600"><strong>ภาษาไทย:</strong> กระบวนการนี้ต้องทำซ้ำและปรับเปลี่ยนอยู่ตลอด เนื่องจากเมื่อทดสอบหาความบกพร่องได้แล้ว จะต้องวนกลับไปปรับปรุงคุณภาพให้ดียิ่งขึ้นตามลำดับเป็นวงกลมต่อเนื่อง (ข้อ B)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ==================== TAB 2: INTERACTIVE ASSESSMENT ==================== -->
+        <section id="tab-practice" class="hidden space-y-12 no-print">
+
+            <!-- PARAGRAPH PRACTICE DRAG-N-DROP ALTERNATIVE (CLICK TO CHOOSE) -->
+            <div class="bg-white rounded-lg shadow-md border border-gray-200 p-6 md:p-8">
+                <div class="border-b pb-4 mb-6">
+                    <span class="text-xs font-bold text-blue-700 uppercase tracking-widest block">CHALLENGE 1: FILL IN THE PARAGRAPH</span>
+                    <h2 class="text-2xl font-bold color-navy academic-header">Interactive Key Concept Builder</h2>
+                    <p class="text-sm text-gray-500">Tap a blank in the paragraph below, then click a word from the bank to insert it correctly!</p>
+                </div>
+
+                <!-- Word Selection Pool -->
+                <div class="mb-6 p-4 bg-slate-50 rounded-lg border border-gray-200">
+                    <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-3">Available Word Bank:</span>
+                    <div class="flex flex-wrap gap-2" id="practice-word-pool">
+                        <button onclick="insertWord('prototype')" class="px-3 py-2 bg-white hover:bg-slate-100 border border-gray-300 font-semibold rounded text-sm text-gray-700 transition" id="word-btn-prototype">prototype</button>
+                        <button onclick="insertWord('problem')" class="px-3 py-2 bg-white hover:bg-slate-100 border border-gray-300 font-semibold rounded text-sm text-gray-700 transition" id="word-btn-problem">problem</button>
+                        <button onclick="insertWord('improve')" class="px-3 py-2 bg-white hover:bg-slate-100 border border-gray-300 font-semibold rounded text-sm text-gray-700 transition" id="word-btn-improve">improve</button>
+                        <button onclick="insertWord('brainstorm')" class="px-3 py-2 bg-white hover:bg-slate-100 border border-gray-300 font-semibold rounded text-sm text-gray-700 transition" id="word-btn-brainstorm">brainstorm</button>
+                        <button onclick="insertWord('test')" class="px-3 py-2 bg-white hover:bg-slate-100 border border-gray-300 font-semibold rounded text-sm text-gray-700 transition" id="word-btn-test">test</button>
+                        <button onclick="insertWord('present')" class="px-3 py-2 bg-white hover:bg-slate-100 border border-gray-300 font-semibold rounded text-sm text-gray-700 transition" id="word-btn-present">present</button>
+                        <button onclick="insertWord('select')" class="px-3 py-2 bg-white hover:bg-slate-100 border border-gray-300 font-semibold rounded text-sm text-gray-700 transition" id="word-btn-select">select</button>
+                    </div>
+                </div>
+
+                <!-- Paragraph Input Canvas -->
+                <div class="p-6 md:p-8 bg-slate-50 rounded-lg border border-slate-200 leading-loose text-base md:text-lg">
+                    <p class="indent-8 text-justify">
+                        The Engineering Design Process begins when you identify a 
+                        <span onclick="setActiveSlot(1)" id="slot-1" class="inline-block px-3 py-1 border-b-2 border-dashed border-gray-400 bg-white hover:bg-amber-100 cursor-pointer min-w-[100px] text-center font-bold text-blue-700 rounded transition">[ Tap Slot 1 ]</span>. 
+                        After researching, the next step is to 
+                        <span onclick="setActiveSlot(2)" id="slot-2" class="inline-block px-3 py-1 border-b-2 border-dashed border-gray-400 bg-white hover:bg-amber-100 cursor-pointer min-w-[100px] text-center font-bold text-blue-700 rounded transition">[ Tap Slot 2 ]</span> 
+                        as many solutions as possible. From this list of ideas, you must 
+                        <span onclick="setActiveSlot(3)" id="slot-3" class="inline-block px-3 py-1 border-b-2 border-dashed border-gray-400 bg-white hover:bg-amber-100 cursor-pointer min-w-[100px] text-center font-bold text-blue-700 rounded transition">[ Tap Slot 3 ]</span> 
+                        the best one to develop further. You then plan and build a 
+                        <span onclick="setActiveSlot(4)" id="slot-4" class="inline-block px-3 py-1 border-b-2 border-dashed border-gray-400 bg-white hover:bg-amber-100 cursor-pointer min-w-[100px] text-center font-bold text-blue-700 rounded transition">[ Tap Slot 4 ]</span>, 
+                        which is an early model of your solution. It is very important to 
+                        <span onclick="setActiveSlot(5)" id="slot-5" class="inline-block px-3 py-1 border-b-2 border-dashed border-gray-400 bg-white hover:bg-amber-100 cursor-pointer min-w-[100px] text-center font-bold text-blue-700 rounded transition">[ Tap Slot 5 ]</span> 
+                        this model to see if it works and to find its weaknesses. Based on the results, you then 
+                        <span onclick="setActiveSlot(6)" id="slot-6" class="inline-block px-3 py-1 border-b-2 border-dashed border-gray-400 bg-white hover:bg-amber-100 cursor-pointer min-w-[100px] text-center font-bold text-blue-700 rounded transition">[ Tap Slot 6 ]</span> 
+                        the design. The final step is to 
+                        <span onclick="setActiveSlot(7)" id="slot-7" class="inline-block px-3 py-1 border-b-2 border-dashed border-gray-400 bg-white hover:bg-amber-100 cursor-pointer min-w-[100px] text-center font-bold text-blue-700 rounded transition">[ Tap Slot 7 ]</span> 
+                        your solution to others.
+                    </p>
+                </div>
+
+                <!-- Verification Action and Message Panel -->
+                <div class="mt-6 flex flex-col sm:flex-row gap-4 items-center justify-between">
+                    <span id="slot-active-status" class="text-sm font-semibold text-slate-600">Status: Please click any empty slot slot above to start filling it!</span>
+                    <div class="flex gap-2">
+                        <button onclick="clearParagraphPractice()" class="px-4 py-2 border rounded font-semibold text-sm hover:bg-gray-100 text-gray-700">Clear All</button>
+                        <button onclick="checkParagraphAnswers()" class="px-6 py-2 bg-navy text-white rounded font-bold text-sm hover:bg-blue-900 shadow">Submit Answers</button>
+                    </div>
+                </div>
+
+                <!-- Custom Inline Notification Box for Challenge 1 -->
+                <div id="challenge-1-notification" class="hidden mt-4 p-4 rounded-lg border text-center font-bold"></div>
+            </div>
+
+            <!-- MULTIPLE CHOICE ASSESSMENT INTERACTIVE PLAYGROUND -->
+            <div class="bg-white rounded-lg shadow-md border border-gray-200 p-6 md:p-8">
+                <div class="border-b pb-4 mb-6">
+                    <span class="text-xs font-bold text-blue-700 uppercase tracking-widest block">CHALLENGE 2: INTERACTIVE LESSON QUIZ</span>
+                    <h2 class="text-2xl font-bold color-navy academic-header">Lesson Review Quiz Playground</h2>
+                    <p class="text-sm text-gray-500">Pick your best answer for each multiple-choice question. Complete the test to unlock your total score!</p>
+                </div>
+
+                <!-- QUIZ COMPACT INTERACTIVE FLOW -->
+                <div class="space-y-8" id="interactive-quiz-container">
+                    
+                    <!-- Question Block 1 -->
+                    <div class="p-5 bg-slate-50 rounded-lg border border-slate-200" id="quiz-block-1">
+                        <span class="text-xs font-bold text-slate-500 uppercase tracking-widest block">Question 1 of 5</span>
+                        <h3 class="font-bold text-md md:text-lg color-navy mt-1">What is the primary purpose of the Engineering Design Process?</h3>
+                        <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <button onclick="recordQuizAnswer(1, 'A')" id="q1-opt-A" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>A.</strong> To conduct scientific experiments.
+                            </button>
+                            <button onclick="recordQuizAnswer(1, 'B')" id="q1-opt-B" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>B.</strong> To find practical solutions to real-world problems.
+                            </button>
+                            <button onclick="recordQuizAnswer(1, 'C')" id="q1-opt-C" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>C.</strong> To write a research paper.
+                            </button>
+                            <button onclick="recordQuizAnswer(1, 'D')" id="q1-opt-D" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>D.</strong> To learn about historical inventions.
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Question Block 2 -->
+                    <div class="p-5 bg-slate-50 rounded-lg border border-slate-200" id="quiz-block-2">
+                        <span class="text-xs font-bold text-slate-500 uppercase tracking-widest block">Question 2 of 5</span>
+                        <h3 class="font-bold text-md md:text-lg color-navy mt-1">What is a "prototype"?</h3>
+                        <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <button onclick="recordQuizAnswer(2, 'A')" id="q2-opt-A" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>A.</strong> The final, perfect version of a product.
+                            </button>
+                            <button onclick="recordQuizAnswer(2, 'B')" id="q2-opt-B" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>B.</strong> A list of ideas for a solution.
+                            </button>
+                            <button onclick="recordQuizAnswer(2, 'C')" id="q2-opt-C" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>C.</strong> An early model built to test a concept.
+                            </button>
+                            <button onclick="recordQuizAnswer(2, 'D')" id="q2-opt-D" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>D.</strong> The marketing plan for a new invention.
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Question Block 3 -->
+                    <div class="p-5 bg-slate-50 rounded-lg border border-slate-200" id="quiz-block-3">
+                        <span class="text-xs font-bold text-slate-500 uppercase tracking-widest block">Question 3 of 5</span>
+                        <h3 class="font-bold text-md md:text-lg color-navy mt-1">Limitations on a design, such as budget or available materials, are called</h3>
+                        <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <button onclick="recordQuizAnswer(3, 'A')" id="q3-opt-A" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>A.</strong> Prototypes
+                            </button>
+                            <button onclick="recordQuizAnswer(3, 'B')" id="q3-opt-B" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>B.</strong> Solutions
+                            </button>
+                            <button onclick="recordQuizAnswer(3, 'C')" id="q3-opt-C" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>C.</strong> Problems
+                            </button>
+                            <button onclick="recordQuizAnswer(3, 'D')" id="q3-opt-D" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>D.</strong> Constraints
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Question Block 4 -->
+                    <div class="p-5 bg-slate-50 rounded-lg border border-slate-200" id="quiz-block-4">
+                        <span class="text-xs font-bold text-slate-500 uppercase tracking-widest block">Question 4 of 5</span>
+                        <h3 class="font-bold text-md md:text-lg color-navy mt-1">Which step involves thinking of as many creative ideas as possible?</h3>
+                        <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <button onclick="recordQuizAnswer(4, 'A')" id="q4-opt-A" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>A.</strong> Testing the Prototype
+                            </button>
+                            <button onclick="recordQuizAnswer(4, 'B')" id="q4-opt-B" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>B.</strong> Problem Identification
+                            </button>
+                            <button onclick="recordQuizAnswer(4, 'C')" id="q4-opt-C" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>C.</strong> Gathering Information and Brainstorming
+                            </button>
+                            <button onclick="recordQuizAnswer(4, 'D')" id="q4-opt-D" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>D.</strong> Presenting the Solution
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Question Block 5 -->
+                    <div class="p-5 bg-slate-50 rounded-lg border border-slate-200" id="quiz-block-5">
+                        <span class="text-xs font-bold text-slate-500 uppercase tracking-widest block">Question 5 of 5</span>
+                        <h3 class="font-bold text-md md:text-lg color-navy mt-1">Why is the Engineering Design Process often shown as a cycle?</h3>
+                        <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <button onclick="recordQuizAnswer(5, 'A')" id="q5-opt-A" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>A.</strong> Because it has no beginning or end.
+                            </button>
+                            <button onclick="recordQuizAnswer(5, 'B')" id="q5-opt-B" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>B.</strong> Because it is a process of continuous testing and improvement.
+                            </button>
+                            <button onclick="recordQuizAnswer(5, 'C')" id="q5-opt-C" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>C.</strong> Because it is only used for designing wheels.
+                            </button>
+                            <button onclick="recordQuizAnswer(5, 'D')" id="q5-opt-D" class="quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm">
+                                <strong>D.</strong> Because each step is equally difficult.
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Score Reporting Card -->
+                <div class="mt-8 p-6 bg-slate-950 rounded-xl text-white flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-14 h-14 rounded-full bg-gold/15 flex items-center justify-center text-3xl text-gold border border-gold/40">
+                            🏁
+                        </div>
+                        <div>
+                            <span class="text-xs text-gold font-bold uppercase tracking-widest block">Practice Scoreboard</span>
+                            <h3 class="font-bold text-lg" id="quiz-final-status">Select answers to review your performance metrics!</h3>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <button onclick="resetReviewQuiz()" class="px-4 py-2 border border-gray-600 rounded text-sm hover:bg-slate-900 transition font-bold">Reset Quiz</button>
+                        <button onclick="submitReviewQuiz()" class="px-6 py-2 bg-gold hover:bg-yellow-500 text-slate-900 rounded font-black text-sm shadow transition">Submit Test</button>
+                    </div>
+                </div>
+
+                <!-- Custom Inline Notification Box for Quiz -->
+                <div id="challenge-2-notification" class="hidden mt-4 p-4 rounded-lg border text-center font-bold"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- TRADITIONAL FOOTER PANEL -->
+    <footer class="bg-slate-950 border-t-2 border-gold py-8 px-4 text-center text-xs text-gray-500 no-print">
+        <div class="max-w-5xl mx-auto space-y-2">
+            <p class="font-bold text-gray-400">Classroom Companion for Module 1 Lesson 1 (Mo1-L1)</p>
+            <p>Aligned with Grade 9 / Matthayom 3 STEM Curriculum Standards for Bilingual Integration.</p>
+            <p>&copy; 2026 Academic Publishing & Learning Co. Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- INLINE JAVA SCRIPT LOGIC -->
+    <script>
+        // Tab switching controller
+        function switchTab(activeTab) {
+            const studySection = document.getElementById('tab-study');
+            const practiceSection = document.getElementById('tab-practice');
+            const studyBtn = document.getElementById('btn-study');
+            const practiceBtn = document.getElementById('btn-practice');
+
+            if (activeTab === 'study') {
+                studySection.classList.remove('hidden');
+                practiceSection.classList.add('hidden');
+                studyBtn.className = "px-4 py-2 bg-gold text-slate-900 font-semibold rounded shadow transition hover:bg-yellow-500 text-xs md:text-sm";
+                practiceBtn.className = "px-4 py-2 bg-slate-800 text-gray-300 font-semibold rounded shadow transition hover:bg-slate-700 text-xs md:text-sm";
+            } else {
+                studySection.classList.add('hidden');
+                practiceSection.classList.remove('hidden');
+                studyBtn.className = "px-4 py-2 bg-slate-800 text-gray-300 font-semibold rounded shadow transition hover:bg-slate-700 text-xs md:text-sm";
+                practiceBtn.className = "px-4 py-2 bg-gold text-slate-900 font-semibold rounded shadow transition hover:bg-yellow-500 text-xs md:text-sm";
+            }
+        }
+
+        // --- Challenge 1: Key Concept Builder Script ---
+        let currentActiveSlotId = null;
+        const paragraphAnswers = {
+            1: "problem",
+            2: "brainstorm",
+            3: "select",
+            4: "prototype",
+            5: "test",
+            6: "improve",
+            7: "present"
+        };
+        const currentStudentParagraph = {
+            1: null,
+            2: null,
+            3: null,
+            4: null,
+            5: null,
+            6: null,
+            7: null
+        };
+
+        function setActiveSlot(slotId) {
+            // Remove previous active highlight
+            if (currentActiveSlotId) {
+                document.getElementById(`slot-${currentActiveSlotId}`).classList.remove('ring-4', 'ring-gold', 'bg-yellow-100');
+            }
+            currentActiveSlotId = slotId;
+            document.getElementById(`slot-${slotId}`).classList.add('ring-4', 'ring-gold', 'bg-yellow-100');
+            document.getElementById('slot-active-status').innerText = `Status: Editing Slot ${slotId}. Click a word below to insert!`;
+        }
+
+        function insertWord(wordValue) {
+            if (!currentActiveSlotId) {
+                showChallenge1Feedback("⚠️ Please tap an empty space/slot inside the paragraph first!", "bg-red-50 border-red-300 text-red-800");
+                return;
+            }
+
+            // Assign word to local state
+            currentStudentParagraph[currentActiveSlotId] = wordValue;
+
+            // Update UI
+            const slotEl = document.getElementById(`slot-${currentActiveSlotId}`);
+            slotEl.innerText = wordValue;
+            slotEl.classList.add('bg-blue-50', 'text-blue-900', 'font-bold');
+            slotEl.classList.remove('ring-4', 'ring-gold', 'bg-yellow-100');
+
+            // Find and highlight word button as "used"
+            const wordBtn = document.getElementById(`word-btn-${wordValue}`);
+            if (wordBtn) {
+                wordBtn.classList.add('opacity-50', 'bg-gray-100', 'cursor-not-allowed');
+            }
+
+            // Reset active slot status
+            currentActiveSlotId = null;
+            document.getElementById('slot-active-status').innerText = "Status: Word inserted! Tap another empty slot to continue.";
+        }
+
+        function checkParagraphAnswers() {
+            let correctCount = 0;
+            let complete = true;
+
+            for (let i = 1; i <= 7; i++) {
+                if (!currentStudentParagraph[i]) {
+                    complete = false;
+                } else if (currentStudentParagraph[i] === paragraphAnswers[i]) {
+                    correctCount++;
+                    document.getElementById(`slot-${i}`).className = "inline-block px-3 py-1 border-b-2 border-emerald-500 bg-emerald-50 text-emerald-900 font-bold text-center rounded";
+                } else {
+                    document.getElementById(`slot-${i}`).className = "inline-block px-3 py-1 border-b-2 border-red-500 bg-red-50 text-red-900 font-bold text-center rounded";
+                }
+            }
+
+            if (!complete) {
+                showChallenge1Feedback("⚠️ Some slots are empty. Please fill in all 7 slots before submitting!", "bg-amber-50 border-amber-300 text-amber-800");
+                return;
+            }
+
+            if (correctCount === 7) {
+                showChallenge1Feedback("🎉 Amazing Job! 7/7 Correct! ยอดเยี่ยมมาก ทุกคำศัพท์ได้รับการเติมอย่างถูกต้อง!", "bg-emerald-50 border-emerald-300 text-emerald-800");
+            } else {
+                showChallenge1Feedback(`❌ Correct: ${correctCount}/7. Keep trying to fix highlighted red words! พยายามอีกนิด! แก้ไขช่องที่มีสีแดง`, "bg-red-50 border-red-300 text-red-800");
+            }
+        }
+
+        function clearParagraphPractice() {
+            currentActiveSlotId = null;
+            document.getElementById('slot-active-status').innerText = "Status: Please click any empty slot slot above to start filling it!";
+            
+            for (let i = 1; i <= 7; i++) {
+                currentStudentParagraph[i] = null;
+                const slotEl = document.getElementById(`slot-${i}`);
+                slotEl.className = "inline-block px-3 py-1 border-b-2 border-dashed border-gray-400 bg-white hover:bg-amber-100 cursor-pointer min-w-[100px] text-center font-bold text-blue-700 rounded transition";
+                slotEl.innerText = `[ Tap Slot ${i} ]`;
+            }
+
+            // Reset word bank opacity buttons
+            const wordList = ['prototype', 'problem', 'improve', 'brainstorm', 'test', 'present', 'select'];
+            wordList.forEach(w => {
+                const btn = document.getElementById(`word-btn-${w}`);
+                if (btn) btn.className = "px-3 py-2 bg-white hover:bg-slate-100 border border-gray-300 font-semibold rounded text-sm text-gray-700 transition";
+            });
+
+            document.getElementById('challenge-1-notification').classList.add('hidden');
+        }
+
+        function showChallenge1Feedback(message, classes) {
+            const block = document.getElementById('challenge-1-notification');
+            block.className = `p-4 rounded-lg border text-center font-bold ${classes}`;
+            block.innerText = message;
+            block.classList.remove('hidden');
+        }
+
+
+        // --- Challenge 2: Interactive Review Quiz Script ---
+        const quizAnswers = {
+            1: 'B',
+            2: 'C',
+            3: 'D',
+            4: 'C',
+            5: 'B'
+        };
+        const studentQuizAnswers = {
+            1: null,
+            2: null,
+            3: null,
+            4: null,
+            5: null
+        };
+
+        function recordQuizAnswer(qId, optionVal) {
+            studentQuizAnswers[qId] = optionVal;
+
+            // Reset buttons styling in the question block
+            const block = document.getElementById(`quiz-block-${qId}`);
+            const buttons = block.querySelectorAll('.quiz-btn');
+            buttons.forEach(btn => {
+                btn.className = "quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm";
+            });
+
+            // Highlight chosen option
+            const chosenBtn = document.getElementById(`q${qId}-opt-${optionVal}`);
+            chosenBtn.className = "quiz-btn text-left p-3 border-2 border-gold bg-amber-50 text-amber-900 font-bold transition text-sm rounded-lg shadow-sm";
+
+            updateQuizStatusMessage();
+        }
+
+        function updateQuizStatusMessage() {
+            let answered = 0;
+            for (let i = 1; i <= 5; i++) {
+                if (studentQuizAnswers[i] !== null) answered++;
+            }
+            document.getElementById('quiz-final-status').innerText = `You have answered ${answered} out of 5 questions. Hit 'Submit Test' below when finished!`;
+        }
+
+        function submitReviewQuiz() {
+            let answered = 0;
+            for (let i = 1; i <= 5; i++) {
+                if (studentQuizAnswers[i] !== null) answered++;
+            }
+
+            if (answered < 5) {
+                showChallenge2Feedback("⚠️ Please answer all 5 multiple choice questions before submitting!", "bg-amber-50 border-amber-300 text-amber-800");
+                return;
+            }
+
+            let score = 0;
+            for (let i = 1; i <= 5; i++) {
+                const correctOption = quizAnswers[i];
+                const studentOption = studentQuizAnswers[i];
+
+                const block = document.getElementById(`quiz-block-${i}`);
+                const buttons = block.querySelectorAll('.quiz-btn');
+
+                // Color code all choices to reveal correct vs wrong
+                buttons.forEach(btn => {
+                    const optionIdStr = btn.id.slice(-1); // gets 'A', 'B', etc.
+                    if (optionIdStr === correctOption) {
+                        btn.className = "quiz-btn text-left p-3 border-2 border-emerald-500 bg-emerald-100 text-emerald-900 font-bold text-sm rounded-lg";
+                    } else if (optionIdStr === studentOption) {
+                        btn.className = "quiz-btn text-left p-3 border-2 border-red-500 bg-red-100 text-red-900 font-bold text-sm rounded-lg opacity-85";
+                    } else {
+                        btn.className = "quiz-btn text-left p-3 border rounded-lg bg-white opacity-40 text-sm cursor-not-allowed";
+                    }
+                });
+
+                if (studentOption === correctOption) score++;
+            }
+
+            // Display Score Summary
+            document.getElementById('quiz-final-status').innerText = `Score: ${score} / 5 Correct Answers! Keep reviewing using the Core Explanations!`;
+            
+            if (score === 5) {
+                showChallenge2Feedback("🏆 Masterwork! 5/5 Perfect Score! คุณเข้าใจหลักวิศวกรรมและการคิดวิเคราะห์อย่างยอดเยี่ยมที่สุด!", "bg-emerald-50 border-emerald-300 text-emerald-800");
+            } else {
+                showChallenge2Feedback(`✨ Score: ${score}/5. Study the green indicators to find the correct options! ทบทวนเฉลยด้วยแถบสีเขียว`, "bg-blue-50 border-blue-300 text-blue-800");
+            }
+        }
+
+        function resetReviewQuiz() {
+            for (let i = 1; i <= 5; i++) {
+                studentQuizAnswers[i] = null;
+                const block = document.getElementById(`quiz-block-${i}`);
+                const buttons = block.querySelectorAll('.quiz-btn');
+                buttons.forEach(btn => {
+                    btn.className = "quiz-btn text-left p-3 border rounded-lg bg-white hover:bg-slate-100 transition text-sm";
+                });
+            }
+
+            document.getElementById('quiz-final-status').innerText = "Select answers to review your performance metrics!";
+            document.getElementById('challenge-2-notification').classList.add('hidden');
+        }
+
+        function showChallenge2Feedback(message, classes) {
+            const block = document.getElementById('challenge-2-notification');
+            block.className = `p-4 rounded-lg border text-center font-bold ${classes}`;
+            block.innerText = message;
+            block.classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
